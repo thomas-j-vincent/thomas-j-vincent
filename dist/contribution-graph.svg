@@ -59,8 +59,8 @@
 <text class="lbl" x="14" y="83">Wed</text>
 <text class="lbl" x="14" y="111">Fri</text>
 <rect class="cell lvl1" x="42" y="32" width="11" height="11" rx="2" style="animation-delay:0.000s"><title>2025-12-28: 2 contributions</title></rect>
-<rect class="cell lvl2" x="42" y="46" width="11" height="11" rx="2" style="animation-delay:0.012s"><title>2025-12-29: 4 contributions</title></rect>
-<rect class="cell lvl3" x="42" y="60" width="11" height="11" rx="2" style="animation-delay:0.024s"><title>2025-12-30: 7 contributions</title></rect>
+<rect class="cell lvl1" x="42" y="46" width="11" height="11" rx="2" style="animation-delay:0.012s"><title>2025-12-29: 4 contributions</title></rect>
+<rect class="cell lvl2" x="42" y="60" width="11" height="11" rx="2" style="animation-delay:0.024s"><title>2025-12-30: 7 contributions</title></rect>
 <rect class="cell lvl4" x="42" y="74" width="11" height="11" rx="2" style="animation-delay:0.036s"><title>2025-12-31: 61 contributions</title></rect>
 <rect class="cell lvl0" x="42" y="88" width="11" height="11" rx="2" style="animation-delay:0.048s"><title>2026-01-01: 0 contributions</title></rect>
 <rect class="cell lvl0" x="42" y="102" width="11" height="11" rx="2" style="animation-delay:0.060s"><title>2026-01-02: 0 contributions</title></rect>
@@ -73,21 +73,21 @@
 <rect class="cell lvl0" x="56" y="102" width="11" height="11" rx="2" style="animation-delay:0.144s"><title>2026-01-09: 0 contributions</title></rect>
 <rect class="cell lvl0" x="56" y="116" width="11" height="11" rx="2" style="animation-delay:0.156s"><title>2026-01-10: 0 contributions</title></rect>
 <rect class="cell lvl0" x="70" y="32" width="11" height="11" rx="2" style="animation-delay:0.168s"><title>2026-01-11: 0 contributions</title></rect>
-<rect class="cell lvl2" x="70" y="46" width="11" height="11" rx="2" style="animation-delay:0.180s"><title>2026-01-12: 4 contributions</title></rect>
+<rect class="cell lvl1" x="70" y="46" width="11" height="11" rx="2" style="animation-delay:0.180s"><title>2026-01-12: 4 contributions</title></rect>
 <rect class="cell lvl2" x="70" y="60" width="11" height="11" rx="2" style="animation-delay:0.192s"><title>2026-01-13: 5 contributions</title></rect>
-<rect class="cell lvl2" x="70" y="74" width="11" height="11" rx="2" style="animation-delay:0.204s"><title>2026-01-14: 4 contributions</title></rect>
-<rect class="cell lvl2" x="70" y="88" width="11" height="11" rx="2" style="animation-delay:0.216s"><title>2026-01-15: 4 contributions</title></rect>
-<rect class="cell lvl2" x="70" y="102" width="11" height="11" rx="2" style="animation-delay:0.228s"><title>2026-01-16: 4 contributions</title></rect>
-<rect class="cell lvl2" x="70" y="116" width="11" height="11" rx="2" style="animation-delay:0.240s"><title>2026-01-17: 4 contributions</title></rect>
-<rect class="cell lvl2" x="84" y="32" width="11" height="11" rx="2" style="animation-delay:0.252s"><title>2026-01-18: 4 contributions</title></rect>
+<rect class="cell lvl1" x="70" y="74" width="11" height="11" rx="2" style="animation-delay:0.204s"><title>2026-01-14: 4 contributions</title></rect>
+<rect class="cell lvl1" x="70" y="88" width="11" height="11" rx="2" style="animation-delay:0.216s"><title>2026-01-15: 4 contributions</title></rect>
+<rect class="cell lvl1" x="70" y="102" width="11" height="11" rx="2" style="animation-delay:0.228s"><title>2026-01-16: 4 contributions</title></rect>
+<rect class="cell lvl1" x="70" y="116" width="11" height="11" rx="2" style="animation-delay:0.240s"><title>2026-01-17: 4 contributions</title></rect>
+<rect class="cell lvl1" x="84" y="32" width="11" height="11" rx="2" style="animation-delay:0.252s"><title>2026-01-18: 4 contributions</title></rect>
 <rect class="cell lvl1" x="84" y="46" width="11" height="11" rx="2" style="animation-delay:0.264s"><title>2026-01-19: 1 contributions</title></rect>
-<rect class="cell lvl2" x="84" y="60" width="11" height="11" rx="2" style="animation-delay:0.276s"><title>2026-01-20: 4 contributions</title></rect>
-<rect class="cell lvl2" x="84" y="74" width="11" height="11" rx="2" style="animation-delay:0.288s"><title>2026-01-21: 4 contributions</title></rect>
-<rect class="cell lvl2" x="84" y="88" width="11" height="11" rx="2" style="animation-delay:0.300s"><title>2026-01-22: 4 contributions</title></rect>
-<rect class="cell lvl2" x="84" y="102" width="11" height="11" rx="2" style="animation-delay:0.312s"><title>2026-01-23: 4 contributions</title></rect>
-<rect class="cell lvl2" x="84" y="116" width="11" height="11" rx="2" style="animation-delay:0.324s"><title>2026-01-24: 4 contributions</title></rect>
-<rect class="cell lvl2" x="98" y="32" width="11" height="11" rx="2" style="animation-delay:0.336s"><title>2026-01-25: 4 contributions</title></rect>
-<rect class="cell lvl2" x="98" y="46" width="11" height="11" rx="2" style="animation-delay:0.348s"><title>2026-01-26: 4 contributions</title></rect>
+<rect class="cell lvl1" x="84" y="60" width="11" height="11" rx="2" style="animation-delay:0.276s"><title>2026-01-20: 4 contributions</title></rect>
+<rect class="cell lvl1" x="84" y="74" width="11" height="11" rx="2" style="animation-delay:0.288s"><title>2026-01-21: 4 contributions</title></rect>
+<rect class="cell lvl1" x="84" y="88" width="11" height="11" rx="2" style="animation-delay:0.300s"><title>2026-01-22: 4 contributions</title></rect>
+<rect class="cell lvl1" x="84" y="102" width="11" height="11" rx="2" style="animation-delay:0.312s"><title>2026-01-23: 4 contributions</title></rect>
+<rect class="cell lvl1" x="84" y="116" width="11" height="11" rx="2" style="animation-delay:0.324s"><title>2026-01-24: 4 contributions</title></rect>
+<rect class="cell lvl1" x="98" y="32" width="11" height="11" rx="2" style="animation-delay:0.336s"><title>2026-01-25: 4 contributions</title></rect>
+<rect class="cell lvl1" x="98" y="46" width="11" height="11" rx="2" style="animation-delay:0.348s"><title>2026-01-26: 4 contributions</title></rect>
 <rect class="cell lvl0" x="98" y="60" width="11" height="11" rx="2" style="animation-delay:0.360s"><title>2026-01-27: 0 contributions</title></rect>
 <rect class="cell lvl0" x="98" y="74" width="11" height="11" rx="2" style="animation-delay:0.372s"><title>2026-01-28: 0 contributions</title></rect>
 <rect class="cell lvl0" x="98" y="88" width="11" height="11" rx="2" style="animation-delay:0.384s"><title>2026-01-29: 0 contributions</title></rect>
@@ -112,16 +112,16 @@
 <rect class="cell lvl0" x="140" y="60" width="11" height="11" rx="2" style="animation-delay:0.612s"><title>2026-02-17: 0 contributions</title></rect>
 <rect class="cell lvl0" x="140" y="74" width="11" height="11" rx="2" style="animation-delay:0.624s"><title>2026-02-18: 0 contributions</title></rect>
 <rect class="cell lvl2" x="140" y="88" width="11" height="11" rx="2" style="animation-delay:0.636s"><title>2026-02-19: 5 contributions</title></rect>
-<rect class="cell lvl2" x="140" y="102" width="11" height="11" rx="2" style="animation-delay:0.648s"><title>2026-02-20: 4 contributions</title></rect>
-<rect class="cell lvl2" x="140" y="116" width="11" height="11" rx="2" style="animation-delay:0.660s"><title>2026-02-21: 4 contributions</title></rect>
-<rect class="cell lvl2" x="154" y="32" width="11" height="11" rx="2" style="animation-delay:0.672s"><title>2026-02-22: 4 contributions</title></rect>
+<rect class="cell lvl1" x="140" y="102" width="11" height="11" rx="2" style="animation-delay:0.648s"><title>2026-02-20: 4 contributions</title></rect>
+<rect class="cell lvl1" x="140" y="116" width="11" height="11" rx="2" style="animation-delay:0.660s"><title>2026-02-21: 4 contributions</title></rect>
+<rect class="cell lvl1" x="154" y="32" width="11" height="11" rx="2" style="animation-delay:0.672s"><title>2026-02-22: 4 contributions</title></rect>
 <rect class="cell lvl1" x="154" y="46" width="11" height="11" rx="2" style="animation-delay:0.684s"><title>2026-02-23: 2 contributions</title></rect>
-<rect class="cell lvl2" x="154" y="60" width="11" height="11" rx="2" style="animation-delay:0.696s"><title>2026-02-24: 3 contributions</title></rect>
-<rect class="cell lvl2" x="154" y="74" width="11" height="11" rx="2" style="animation-delay:0.708s"><title>2026-02-25: 4 contributions</title></rect>
-<rect class="cell lvl2" x="154" y="88" width="11" height="11" rx="2" style="animation-delay:0.720s"><title>2026-02-26: 4 contributions</title></rect>
-<rect class="cell lvl2" x="154" y="102" width="11" height="11" rx="2" style="animation-delay:0.732s"><title>2026-02-27: 3 contributions</title></rect>
-<rect class="cell lvl2" x="154" y="116" width="11" height="11" rx="2" style="animation-delay:0.744s"><title>2026-02-28: 3 contributions</title></rect>
-<rect class="cell lvl2" x="168" y="32" width="11" height="11" rx="2" style="animation-delay:0.756s"><title>2026-03-01: 4 contributions</title></rect>
+<rect class="cell lvl1" x="154" y="60" width="11" height="11" rx="2" style="animation-delay:0.696s"><title>2026-02-24: 3 contributions</title></rect>
+<rect class="cell lvl1" x="154" y="74" width="11" height="11" rx="2" style="animation-delay:0.708s"><title>2026-02-25: 4 contributions</title></rect>
+<rect class="cell lvl1" x="154" y="88" width="11" height="11" rx="2" style="animation-delay:0.720s"><title>2026-02-26: 4 contributions</title></rect>
+<rect class="cell lvl1" x="154" y="102" width="11" height="11" rx="2" style="animation-delay:0.732s"><title>2026-02-27: 3 contributions</title></rect>
+<rect class="cell lvl1" x="154" y="116" width="11" height="11" rx="2" style="animation-delay:0.744s"><title>2026-02-28: 3 contributions</title></rect>
+<rect class="cell lvl1" x="168" y="32" width="11" height="11" rx="2" style="animation-delay:0.756s"><title>2026-03-01: 4 contributions</title></rect>
 <rect class="cell lvl0" x="168" y="46" width="11" height="11" rx="2" style="animation-delay:0.768s"><title>2026-03-02: 0 contributions</title></rect>
 <rect class="cell lvl0" x="168" y="60" width="11" height="11" rx="2" style="animation-delay:0.780s"><title>2026-03-03: 0 contributions</title></rect>
 <rect class="cell lvl0" x="168" y="74" width="11" height="11" rx="2" style="animation-delay:0.792s"><title>2026-03-04: 0 contributions</title></rect>
@@ -129,8 +129,8 @@
 <rect class="cell lvl0" x="168" y="102" width="11" height="11" rx="2" style="animation-delay:0.816s"><title>2026-03-06: 0 contributions</title></rect>
 <rect class="cell lvl0" x="168" y="116" width="11" height="11" rx="2" style="animation-delay:0.828s"><title>2026-03-07: 0 contributions</title></rect>
 <rect class="cell lvl0" x="182" y="32" width="11" height="11" rx="2" style="animation-delay:0.840s"><title>2026-03-08: 0 contributions</title></rect>
-<rect class="cell lvl2" x="182" y="46" width="11" height="11" rx="2" style="animation-delay:0.852s"><title>2026-03-09: 4 contributions</title></rect>
-<rect class="cell lvl2" x="182" y="60" width="11" height="11" rx="2" style="animation-delay:0.864s"><title>2026-03-10: 4 contributions</title></rect>
+<rect class="cell lvl1" x="182" y="46" width="11" height="11" rx="2" style="animation-delay:0.852s"><title>2026-03-09: 4 contributions</title></rect>
+<rect class="cell lvl1" x="182" y="60" width="11" height="11" rx="2" style="animation-delay:0.864s"><title>2026-03-10: 4 contributions</title></rect>
 <rect class="cell lvl1" x="182" y="74" width="11" height="11" rx="2" style="animation-delay:0.876s"><title>2026-03-11: 1 contributions</title></rect>
 <rect class="cell lvl0" x="182" y="88" width="11" height="11" rx="2" style="animation-delay:0.888s"><title>2026-03-12: 0 contributions</title></rect>
 <rect class="cell lvl1" x="182" y="102" width="11" height="11" rx="2" style="animation-delay:0.900s"><title>2026-03-13: 2 contributions</title></rect>
@@ -224,11 +224,11 @@
 <rect class="cell lvl0" x="364" y="60" width="11" height="11" rx="2" style="animation-delay:1.956s"><title>2026-06-09: 0 contributions</title></rect>
 <rect class="cell lvl0" x="364" y="74" width="11" height="11" rx="2" style="animation-delay:1.968s"><title>2026-06-10: 0 contributions</title></rect>
 <rect class="cell lvl0" x="364" y="88" width="11" height="11" rx="2" style="animation-delay:1.980s"><title>2026-06-11: 0 contributions</title></rect>
-<rect class="cell lvl2" x="364" y="102" width="11" height="11" rx="2" style="animation-delay:1.992s"><title>2026-06-12: 4 contributions</title></rect>
+<rect class="cell lvl1" x="364" y="102" width="11" height="11" rx="2" style="animation-delay:1.992s"><title>2026-06-12: 4 contributions</title></rect>
 <rect class="cell lvl0" x="364" y="116" width="11" height="11" rx="2" style="animation-delay:2.004s"><title>2026-06-13: 0 contributions</title></rect>
-<rect class="cell lvl3" x="378" y="32" width="11" height="11" rx="2" style="animation-delay:2.016s"><title>2026-06-14: 6 contributions</title></rect>
+<rect class="cell lvl2" x="378" y="32" width="11" height="11" rx="2" style="animation-delay:2.016s"><title>2026-06-14: 6 contributions</title></rect>
 <rect class="cell lvl0" x="378" y="46" width="11" height="11" rx="2" style="animation-delay:2.028s"><title>2026-06-15: 0 contributions</title></rect>
-<rect class="cell lvl2" x="378" y="60" width="11" height="11" rx="2" style="animation-delay:2.040s"><title>2026-06-16: 4 contributions</title></rect>
+<rect class="cell lvl1" x="378" y="60" width="11" height="11" rx="2" style="animation-delay:2.040s"><title>2026-06-16: 4 contributions</title></rect>
 <rect class="cell lvl0" x="378" y="74" width="11" height="11" rx="2" style="animation-delay:2.052s"><title>2026-06-17: 0 contributions</title></rect>
 <rect class="cell lvl0" x="378" y="88" width="11" height="11" rx="2" style="animation-delay:2.064s"><title>2026-06-18: 0 contributions</title></rect>
 <rect class="cell lvl0" x="378" y="102" width="11" height="11" rx="2" style="animation-delay:2.076s"><title>2026-06-19: 0 contributions</title></rect>
@@ -241,7 +241,7 @@
 <rect class="cell lvl0" x="392" y="102" width="11" height="11" rx="2" style="animation-delay:2.160s"><title>2026-06-26: 0 contributions</title></rect>
 <rect class="cell lvl0" x="392" y="116" width="11" height="11" rx="2" style="animation-delay:2.172s"><title>2026-06-27: 0 contributions</title></rect>
 <rect class="cell lvl0" x="406" y="32" width="11" height="11" rx="2" style="animation-delay:2.184s"><title>2026-06-28: 0 contributions</title></rect>
-<rect class="cell lvl2" x="406" y="46" width="11" height="11" rx="2" style="animation-delay:2.196s"><title>2026-06-29: 3 contributions</title></rect>
+<rect class="cell lvl1" x="406" y="46" width="11" height="11" rx="2" style="animation-delay:2.196s"><title>2026-06-29: 3 contributions</title></rect>
 <rect class="cell lvl0" x="406" y="60" width="11" height="11" rx="2" style="animation-delay:2.208s"><title>2026-06-30: 0 contributions</title></rect>
 <rect class="cell lvl0" x="406" y="74" width="11" height="11" rx="2" style="animation-delay:2.220s"><title>2026-07-01: 0 contributions</title></rect>
 <rect class="cell lvl0" x="406" y="88" width="11" height="11" rx="2" style="animation-delay:2.232s"><title>2026-07-02: 0 contributions</title></rect>
@@ -310,11 +310,11 @@
 <rect class="cell lvl0" x="532" y="88" width="11" height="11" rx="2" style="animation-delay:2.988s"><title>2026-09-03: 0 contributions</title></rect>
 <rect class="cell lvl0" x="532" y="102" width="11" height="11" rx="2" style="animation-delay:3.000s"><title>2026-09-04: 0 contributions</title></rect>
 <rect class="cell lvl1" x="532" y="116" width="11" height="11" rx="2" style="animation-delay:3.012s"><title>2026-09-05: 2 contributions</title></rect>
-<rect class="cell lvl3" x="546" y="32" width="11" height="11" rx="2" style="animation-delay:3.024s"><title>2026-09-06: 7 contributions</title></rect>
-<rect class="cell lvl2" x="546" y="46" width="11" height="11" rx="2" style="animation-delay:3.036s"><title>2026-09-07: 3 contributions</title></rect>
+<rect class="cell lvl2" x="546" y="32" width="11" height="11" rx="2" style="animation-delay:3.024s"><title>2026-09-06: 7 contributions</title></rect>
+<rect class="cell lvl1" x="546" y="46" width="11" height="11" rx="2" style="animation-delay:3.036s"><title>2026-09-07: 3 contributions</title></rect>
 <rect class="cell lvl1" x="546" y="60" width="11" height="11" rx="2" style="animation-delay:3.048s"><title>2026-09-08: 1 contributions</title></rect>
-<rect class="cell lvl4" x="546" y="74" width="11" height="11" rx="2" style="animation-delay:3.060s"><title>2026-09-09: 10 contributions</title></rect>
-<rect class="cell lvl4" x="546" y="88" width="11" height="11" rx="2" style="animation-delay:3.072s"><title>2026-09-10: 9 contributions</title></rect>
+<rect class="cell lvl3" x="546" y="74" width="11" height="11" rx="2" style="animation-delay:3.060s"><title>2026-09-09: 10 contributions</title></rect>
+<rect class="cell lvl2" x="546" y="88" width="11" height="11" rx="2" style="animation-delay:3.072s"><title>2026-09-10: 9 contributions</title></rect>
 <rect class="cell lvl2" x="546" y="102" width="11" height="11" rx="2" style="animation-delay:3.084s"><title>2026-09-11: 5 contributions</title></rect>
 <rect class="cell lvl1" x="546" y="116" width="11" height="11" rx="2" style="animation-delay:3.096s"><title>2026-09-12: 1 contributions</title></rect>
 <rect class="cell lvl0" x="560" y="32" width="11" height="11" rx="2" style="animation-delay:3.108s"><title>2026-09-13: 0 contributions</title></rect>
@@ -422,7 +422,8 @@
 <rect class="cell lvl1" x="756" y="88" width="11" height="11" rx="2" style="animation-delay:4.332s"><title>2026-12-24: 1 contributions</title></rect>
 <rect class="cell lvl1" x="756" y="102" width="11" height="11" rx="2" style="animation-delay:4.344s"><title>2026-12-25: 1 contributions</title></rect>
 <rect class="cell lvl1" x="756" y="116" width="11" height="11" rx="2" style="animation-delay:4.356s"><title>2026-12-26: 1 contributions</title></rect>
-<rect class="cell lvl0" x="770" y="32" width="11" height="11" rx="2" style="animation-delay:4.368s"><title>2026-12-27: 0 contributions</title></rect>
+<rect class="cell lvl1" x="770" y="32" width="11" height="11" rx="2" style="animation-delay:4.368s"><title>2026-12-27: 1 contributions</title></rect>
+<rect class="cell lvl0" x="770" y="46" width="11" height="11" rx="2" style="animation-delay:4.380s"><title>2026-12-28: 0 contributions</title></rect>
 <text class="lbl" x="648" y="151">Less</text>
 <rect class="lvl0" x="674" y="142" width="10" height="10" rx="2"/>
 <rect class="lvl1" x="688" y="142" width="10" height="10" rx="2"/>
